@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PARTY PLEX</title>
+  <style>
+    body {
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      font-size: 60px;
+      margin-bottom: 30px;
+    }
+    .P { color: #4285F4; }
+    .A { color: #EA4335; }
+    .R { color: #FBBC05; }
+    .T { color: #34A853; }
+    .Y { color: #4285F4; }
+    .L { color: #EA4335; }
+    .E { color: #FBBC05; }
+    .X { color: #34A853; }
+    input[type="text"] {
+      width: 500px;
+      padding: 15px;
+      font-size: 18px;
+      border: 1px solid #dcdcdc;
+      border-radius: 25px;
+      outline: none;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 0 10px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background: #f8f8f8;
+    }
+    button:hover {
+      background: #eee;
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <span class="P">P</span><span class="A">A</span><span class="R">R</span><span class="T">T</span><span class="Y">Y</span>
+    &nbsp;
+    <span class="P">P</span><span class="L">L</span><span class="E">E</span><span class="X">X</span>
+  </h1>
+  <form action="https://www.google.com/search" method="GET" target="_blank">
+    <input type="text" name="q" placeholder="Search with Party Plex..." required>
+    <div class="buttons">
+      <button type="submit">Google Search</button>
+      <button type="button" onclick="location.href='https://www.google.com/doodles'">I'm Feeling Lucky</button>
+    </div>
+  </form>
+</body>
+</html>
